@@ -1,0 +1,39 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"multimaps-desc": "ورتن آلے کوں ودھ نقشہ خدمتاں ورت کے نقشے تے کوآرڈینیٹ ڈیٹا ݙکھاوݨ ݙیندا ہے",
+	"multimaps-loading-map": "نقشہ لوڈ تھیندا پیا ہے...",
+	"multimaps-mapservices-must-not-empty-array": "متغیر \"$1\" خالی ایرے کائنی تھی سڳدا",
+	"multimaps-undefined-service-for-layout": "$egMultiMaps_MapServices وچ ترتیب \"$1\" کیتے غیر بیان خدمت پیرامیٹر",
+	"multimaps-wrong-service-for-layout": "ترتیب \"$1\" کیتے بیان خدمت \"$2\" پر ایہ $egMultiMaps_MapServices وچ موجود کائنی",
+	"multimaps-layout-defined-for-layout": "ترتیب \"$1\" کیتے $egMultiMaps_MapServices وچ خدمت دی بجائے ٻئی ترتیب \"$2\" بیان کیتی ڳئی",
+	"multimaps-leaflet-undefined-parameters-for-layer": "$egMultiMaps_MapServices وچ \"$1\" پرت کیتے پیرامیٹر \"source\" تے \"attribution\" ݙیوݨے ہوسن",
+	"multimaps-had-following-errors": "ݙتے ڳئے پیرامیٹراں کوں سمجھݨ ویلے، تلے آلیاں غلطیاں تھئیاں:",
+	"multimaps-element-illegal-value": "پیرامیٹر \"$1\" کیتے، غلط قدر \"$2\" ݙتی ڳئی۔ درست قدراں ہن: $3",
+	"multimaps-element-more-parameters": "ایں نقشہ عنصر \"$1\" کیتے، توقع توں ودھ پیرامیٹر ݙتے ڳئے:",
+	"multimaps-element-parameters-not-processed": "تلے آلے پیرامیٹراں تے عمل کائنی تھیا: $1",
+	"multimaps-circle-radius-not-defined": "دائرے کیتے، رداس بیان کرݨا پوسی",
+	"multimaps-circle-wrong-number-parameters": "دائرے کیتے صرف ݙو پیرامیٹر مقرر کرݨے ہن—مرکز دے نقاط اتے رداس۔ پر {{PLURAL:$1|ہک پیرامیٹر|$1 پیرامیٹر}} ݙتے ڳئے",
+	"multimaps-marker-incorrect-icon": "نشان آئیکن کیتے غلط فائل ناں \"$1\" ݙتا ڳیا۔",
+	"multimaps-marker-incorrect-icon-url": "نشان آئیکن کیتے غلط URL \"$1\" ݙتا ڳیا۔",
+	"multimaps-marker-incorrect-icon-size": "نشان آئیکن \"$2\" کیتے غلط سائز \"$1\" ݙتا ڳیا۔",
+	"multimaps-marker-incorrect-icon-anchor": "نشان آئیکن \"$2\" کیتے غلط اینکر \"$1\" ݙتا ڳیا۔",
+	"multimaps-marker-incorrect-shadow-file": "آئیکن سائے کیتے غلط فائل ناں \"$1\" ݙتا ڳیا۔",
+	"multimaps-marker-incorrect-shadow-url": "آئیکن سائے کیتے غلط URL \"$1\" ݙتا ڳیا۔",
+	"multimaps-marker-incorrect-shadow-size": "آئیکن سائے \"$2\" کیتے غلط سائز \"$1\" ݙتا ڳیا۔",
+	"multimaps-marker-incorrect-shadow-anchor": "آئیکن سائے \"$2\" کیتے غلط اینکر \"$1\" ݙتا ڳیا۔",
+	"multimaps-passed-unavailable-service": "خدمت ناں \"$1\" دستیاب خدمتاں دی لسٹ ($2) وچ کائنی لبھیا۔ طے شدہ خدمت \"$3\" ورتی ڳئی",
+	"multimaps-square-wrong-number-points": "مربع دے نقاط وچ صرف ݙو نقطے ہووݨے چاہیدے ہن، پر {{PLURAL:$1|ہک نقطہ|$1 نقطے}} ݙتے ڳئے",
+	"multimaps-unable-create-element": "نقشہ عنصر \"$1\" بݨایا کائنی ونڄ سڳدا",
+	"multimaps-unable-parse-coordinates": "جغرافیائی کوآرڈینیٹ \"$1\" سمجھ کائنی سڳیا",
+	"multimaps-unable-parse-parameter": "پیرامیٹر \"$1\" سمجھ کائنی سڳیا، قدر \"$2\" ہے",
+	"multimaps-unable-parse-radius": "دائرے دا رداس نمبر قدر ہووݨا چاہیدا ہے، پر \"$1\" ݙتا ڳیا",
+	"multimaps-unknown-class-for-service": "خدمت کیتے بیان کلاس \"$1\" کائنی لبھ سڳدی۔",
+	"multimaps-unknown-parameter": "نامعلوم پیرامیٹر: \"$1\"",
+	"multimaps-error-incorrect-class-for-service": "خدمت کیتے بیان کلاس \"$1\" ورتی کائنی ونڄ سڳدی۔",
+	"multimaps-method-error-unknown-action": "$1: نامعلوم عمل",
+	"multimaps-method-error-unexpected-result": "$1: فنکشن دا غیر متوقع نتیجہ"
+}

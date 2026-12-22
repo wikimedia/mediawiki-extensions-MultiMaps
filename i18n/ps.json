@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"شاه زمان پټان"
+		]
+	},
+	"multimaps-desc": "کارنانو ته اجازه ورکوي چې د گڼو نخشه‌کولو خدمتونو په کارولو سره نخشې وښيي او اومتوکي همغږي کړي",
+	"multimaps-loading-map": "نخشه بارېږې...",
+	"multimaps-mapservices-must-not-empty-array": "\"$1\" اوښتون بايد تش کتار نه وي",
+	"multimaps-undefined-service-for-layout": "په $egMultiMaps_MapServices کې د \"$1\" هډوانې لپاره د خدمتونو ناتعريف شوی ارزښت",
+	"multimaps-unknown-parameter": "نامالوم ارزښت: \"$1\"",
+	"multimaps-method-error-unknown-action": "$1: ناپېژانده چاره",
+	"multimaps-method-error-unexpected-result": "$1: د يوې کړنچارې نه تمه کېدونکې پايله"
+}
